@@ -51,6 +51,49 @@ java Main
 
 ---
 
+## 🧪 Sample Output
+
+Enter Account Holder Name: Sai
+Enter Initial Balance: 1000
+
+1. Deposit
+2. Withdraw
+3. View Transactions
+4. Check Balance
+5. Exit
+
+Enter choice: 1
+Enter amount: 500
+Amount deposited successfully!
+
+Enter choice: 4
+Current Balance: 1500.0
+
+Enter choice: 2
+Enter amount: 300
+Transaction successful!
+
+Enter choice: 4
+Current Balance: 1200.0
+
+Enter choice: 2
+Enter amount: 2000
+Insufficient balance
+
+Enter choice: 2
+Enter amount: -100
+Invalid amount
+
+Enter choice: 3
+Last Transactions:
+500.0
+-300.0
+
+Enter choice: 5
+Exiting...
+
+---
+
 ## 🧪 Sample Flow
 
 * Enter account holder name and initial balance
