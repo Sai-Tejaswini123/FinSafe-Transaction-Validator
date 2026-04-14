@@ -53,6 +53,7 @@ java Main
 
 ## 🧪 Sample Output
 
+```
 Enter Account Holder Name: Sai
 Enter Initial Balance: 1000
 
@@ -91,8 +92,7 @@ Last Transactions:
 
 Enter choice: 5
 Exiting...
-
----
+```
 
 ## 🧪 Sample Flow
 
